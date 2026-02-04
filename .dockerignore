@@ -1,0 +1,37 @@
+# 根目录 .dockerignore（如果需要单独构建整个项目）
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# 文档
+*.md
+docs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 脚本（部署时用不到）
+deploy.sh
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# 依赖和构建产物
+node_modules/
+dist/
+__pycache__/
+*.pyc
+venv/
+env/
+
+# 运行时数据
+backend/uploads/*.pdf
+backend/results/*

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 运行时数据（会用 volumes 挂载）
+uploads/*.pdf
+results/*
+
+# Git
+.git/
+.gitignore
+
+# 环境变量
+.env
+
+# 测试和文档
+test_images/
+*.log
+*.md
+README.md
+
+# 其他
+.pytest_cache/
+.coverage
+htmlcov/
